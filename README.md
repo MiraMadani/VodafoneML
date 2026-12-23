@@ -31,7 +31,7 @@ Because of the strong class imbalance, evaluation prioritizes **ROC-AUC**, **PR-
 | **MLPClassifier** (tuned, `(64,)`) | 0.9166 | 0.2273 | 0.0373 | 0.0641 | 0.7030 | 0.1753 |
 
 - **Best model:** Tuned **XGBoost** (`max_depth=3`, `learning_rate=0.03`, `n_estimators=500`, `subsample=0.8`, `colsample_bytree=0.8`, `gamma=0.3`, `scale_pos_weight`) gives the strongest ranking and minority-class balance.
-- **Unsupervised exploration:** **K-Means** (`k=2`, silhouette ~`0.24`) splits training data into clusters of `3,742` and `10,258` with similar target rates (~`6.8%` vs. ~`8.0%`), useful mainly for segmentation rather than classification.
+
 
 ## How to Run
 
