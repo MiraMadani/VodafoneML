@@ -15,12 +15,12 @@ Because of the strong class imbalance, evaluation prioritizes **ROC-AUC**, **PR-
 
 ## Workflow
 
-1. **Data Understanding** — inspection of types (`452 float64`, `8 int64`), missingness (up to ~94.8% in `service_9_flag_m3` and ~88.8% in `data_type_1_m3`), and anomalies (e.g., negative `days_exp` values).
-2. **Data Cleaning** — clipped negative `days_exp` to `0`, median imputation in `df_useful`, and removal of 19 constant + 48 near-constant columns (`17,500 × 393`).
-3. **EDA** — class imbalance checks, descriptive stats, histograms, target correlations (notably `lt` and `content_count_m1`–`m3`), and group comparisons.
-4. **Preprocessing** — stratified 80/20 split (`14,000` train / `3,500` test), `SimpleImputer(strategy="median")`, and `StandardScaler`.
-5. **Modeling & Tuning** — Logistic Regression, XGBoost, and MLPClassifier, plus unsupervised K-Means clustering on `X_train`.
-6. **Evaluation** — test-set comparison across Accuracy, Precision, Recall, F1, ROC-AUC, and PR-AUC.
+1. **Data Understanding** - inspection of types (`452 float64`, `8 int64`), missingness (up to ~94.8% in `service_9_flag_m3` and ~88.8% in `data_type_1_m3`), and anomalies (e.g., negative `days_exp` values).
+2. **Data Cleaning** - clipped negative `days_exp` to `0`, median imputation in `df_useful`, and removal of 19 constant + 48 near-constant columns (`17,500 × 393`).
+3. **EDA** - class imbalance checks, descriptive stats, histograms, target correlations (notably `lt` and `content_count_m1`–`m3`), and group comparisons.
+4. **Preprocessing** - stratified 80/20 split (`14,000` train / `3,500` test), `SimpleImputer(strategy="median")`, and `StandardScaler`.
+5. **Modeling & Tuning** - Logistic Regression, XGBoost, and MLPClassifier, plus unsupervised K-Means clustering on `X_train`.
+6. **Evaluation** - test-set comparison across Accuracy, Precision, Recall, F1, ROC-AUC, and PR-AUC.
 
 ## Model Comparison (Test Set, 3,500 rows)
 
