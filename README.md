@@ -1,6 +1,6 @@
 # Vodafone Music Subset - Machine Learning Project
 
-Binary classification project predicting whether a telecom subscriber will subscribe to the **Vodafone Music** service (`target`: `1` — subscribed, `0` — not subscribed) using anonymized subscriber behavior data (`vodafone_music_subset.csv`).
+Binary classification project predicting whether a telecom subscriber will subscribe to the **Vodafone Music** service (`target`: `1` - subscribed, `0` - not subscribed) using anonymized subscriber behavior data (`vodafone_music_subset.csv`).
 
 ## Dataset Overview
 
